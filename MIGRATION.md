@@ -16,16 +16,16 @@ Source bytes were copied from the dated export. `tools/check.py prepare` records
 
 ## Adblock list migration (phase 1)
 
-On 2026-11-27 the owner decided to migrate the six existing official adblock list IDs into this repository. The repo keeps the existing IDs, version, and install semantics. Each package has one URL descriptor at `list.txt`; upstream bytes remain dynamic and are not copied into the repository. The Cloud inventory reports version `1.0.0` for all six packages. Upstream licences are not established by that inventory and are marked unknown rather than inferred.
+On 2026-11-27 the owner decided to migrate the six existing official adblock list IDs into this repository. Each package has one URL descriptor at `list.txt`; upstream bytes remain dynamic and are not copied into the repository. The Cloud inventory reports published version `1.0.0` for all six packages. Their manifests are now `1.0.1` because licence metadata changed after publication; each changelog records that verification. Upstream licences below were checked against each project's own licence file or page (the EasyList China filter itself points to the EasyList project licence page).
 
-| Existing package ID | Cloud version | Repository path | Upstream URL | Upstream licence |
-|---|---|---|---|---|
-| `adblock_list/anti-ad` | `1.0.0` | `packages/adblock_list/anti-ad` | `https://anti-ad.net/easylist.txt` | Unknown |
-| `adblock_list/easylist-china` | `1.0.0` | `packages/adblock_list/easylist-china` | `https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt` | Unknown |
-| `adblock_list/easylist` | `1.0.0` | `packages/adblock_list/easylist` | `https://easylist.to/easylist/easylist.txt` | Unknown |
-| `adblock_list/adguard-tracking` | `1.0.0` | `packages/adblock_list/adguard-tracking` | `https://filters.adtidy.org/extension/ublock/filters/3.txt` | Unknown |
-| `adblock_list/easyprivacy` | `1.0.0` | `packages/adblock_list/easyprivacy` | `https://easylist.to/easylist/easyprivacy.txt` | Unknown |
-| `adblock_list/adguard-dns` | `1.0.0` | `packages/adblock_list/adguard-dns` | `https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt` | Unknown |
+| Existing package ID | Published Cloud version | Repository version | Repository path | Upstream URL | SPDX licence | Upstream licence source |
+|---|---:|---:|---|---|---|---|
+| `adblock_list/anti-ad` | `1.0.0` | `1.0.1` | `packages/adblock_list/anti-ad` | `https://anti-ad.net/easylist.txt` | `MIT` | [anti-AD LICENSE](https://github.com/privacy-protection-tools/anti-AD/blob/master/LICENSE) |
+| `adblock_list/easylist-china` | `1.0.0` | `1.0.1` | `packages/adblock_list/easylist-china` | `https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt` | `GPL-3.0-or-later OR CC-BY-SA-3.0+` | [EasyList China filter licence notice](https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt#L6); [EasyList project licence](https://easylist.to/pages/licence.html) |
+| `adblock_list/easylist` | `1.0.0` | `1.0.1` | `packages/adblock_list/easylist` | `https://easylist.to/easylist/easylist.txt` | `GPL-3.0-or-later OR CC-BY-SA-3.0+` | [EasyList project licence](https://easylist.to/pages/licence.html) |
+| `adblock_list/adguard-tracking` | `1.0.0` | `1.0.1` | `packages/adblock_list/adguard-tracking` | `https://filters.adtidy.org/extension/ublock/filters/3.txt` | `GPL-3.0-only` | [AdGuard Filters package licence](https://github.com/AdguardTeam/AdGuardFilters/blob/master/package.json); [LICENSE](https://github.com/AdguardTeam/AdGuardFilters/blob/master/LICENSE) |
+| `adblock_list/easyprivacy` | `1.0.0` | `1.0.1` | `packages/adblock_list/easyprivacy` | `https://easylist.to/easylist/easyprivacy.txt` | `GPL-3.0-or-later OR CC-BY-SA-3.0+` | [EasyList project licence](https://easylist.to/pages/licence.html) |
+| `adblock_list/adguard-dns` | `1.0.0` | `1.0.1` | `packages/adblock_list/adguard-dns` | `https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt` | `GPL-3.0-only` | [AdGuard DNS filter package metadata](https://github.com/AdguardTeam/AdGuardSDNSFilter/blob/master/package.json); [LICENSE](https://github.com/AdguardTeam/AdGuardSDNSFilter/blob/master/LICENSE) |
 
 The Cloud contract accepts one URL-backed file for `adblock_list`, redirects file requests to its URL, and uses `install.format: adblock` with category `ad`. Existing install names and `refresh_interval: 86400` are preserved. Repo validation checks the descriptor shape and HTTPS URL without fetching the subscription. The exact URL-to-URL ownership comparison and broader takeover behavior remain Cloud migration work; this repo change does not perform a live Cloud takeover.
 
