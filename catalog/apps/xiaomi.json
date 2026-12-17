@@ -21,7 +21,7 @@
   ],
   "capabilities": [],
   "category": "vendor",
-  "changelog": "Initial catalog entry.",
+  "changelog": "Install format is app-catalog, so routers can install it.",
   "description": {
     "en": "Domain catalog entry for Xiaomi / MIUI.",
     "zh-CN": "小米/MIUI的域名目录条目。"
@@ -29,7 +29,7 @@
   "files": [],
   "id": "app_template/xiaomi",
   "install": {
-    "format": "app_catalog"
+    "format": "app-catalog"
   },
   "license": "Apache-2.0",
   "min_smartdns_version": "1.0.0",
@@ -39,5 +39,5 @@
   },
   "schema_version": 1,
   "type": "app_template",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
