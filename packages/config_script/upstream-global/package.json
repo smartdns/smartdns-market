@@ -13,12 +13,7 @@
   },
   "files": [
     {
-      "path": "README.md",
-      "sha256": "d6fec0cc7bc479a29a70058195cd7a0aaf5ad23d979b34b8fe0e34744aa91cd5",
-      "size": 151
-    },
-    {
-      "path": "src/script.js",
+      "path": "script.js",
       "sha256": "56a16a842d1f1225275c9f763407f27557cb1df4ba9041bd53758328c11c2ce0",
       "size": 1188
     }
