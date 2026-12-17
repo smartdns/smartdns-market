@@ -1,0 +1,46 @@
+{
+  "authors": [
+    "SmartDNS"
+  ],
+  "capabilities": [
+    "write:config"
+  ],
+  "category": "misc",
+  "changelog": "First release in the market repository.",
+  "description": {
+    "en": "Upstream DNS for mainland China networks: your ISP's DNS plus AliDNS (DoH) and DNSPod (DoT).",
+    "zh-CN": "中国大陆网络的上游 DNS：运营商 DNS + 阿里 DNS（DoH）+ DNSPod（DoT）。"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "102900bafe737bdf8c0c557f2c3fcf9b19d9f687194478e9dd16b26ab066605b",
+      "size": 211
+    },
+    {
+      "path": "src/script.js",
+      "sha256": "171544200a9fc4d78772cd1e4823eb90fa9c0309fa7cb0342835b17bf5361878",
+      "size": 2183
+    }
+  ],
+  "id": "config_script/upstream-cn",
+  "install": {
+    "args": {
+      "isp": "auto"
+    }
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Mainland China upstream",
+    "zh-CN": "中国大陆运营商上游"
+  },
+  "schema_version": 1,
+  "tags": [
+    "upstream",
+    "official",
+    "cn"
+  ],
+  "type": "config_script",
+  "version": "1.1.0"
+}

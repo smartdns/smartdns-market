@@ -1,0 +1,41 @@
+{
+  "authors": [
+    "SmartDNS"
+  ],
+  "capabilities": [
+    "write:config"
+  ],
+  "category": "misc",
+  "changelog": "First release in the market repository.",
+  "description": {
+    "en": "Subscribes to anti-AD and EasyList China and blocks their domain sets.",
+    "zh-CN": "订阅 anti-AD 与 EasyList China，以集合规则拦截广告域名。"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "67a586b553812d7619d5ebe1ef4b9ec5031a64d28d774deada1fa1b8d2bb26b2",
+      "size": 172
+    },
+    {
+      "path": "src/script.js",
+      "sha256": "f3ef06795dc72b1711a3a612a7fd8fbaa98623c843917fdaa89eaac993795713",
+      "size": 1198
+    }
+  ],
+  "id": "config_script/adblock-recommended",
+  "install": {},
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Recommended Ad Blocking",
+    "zh-CN": "推荐广告拦截"
+  },
+  "schema_version": 1,
+  "tags": [
+    "adblock",
+    "ads"
+  ],
+  "type": "config_script",
+  "version": "2.0.1"
+}

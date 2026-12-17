@@ -1,0 +1,41 @@
+{
+  "authors": [
+    "SmartDNS"
+  ],
+  "capabilities": [
+    "write:config"
+  ],
+  "category": "search",
+  "changelog": "First release in the market repository.",
+  "description": {
+    "en": "Forces Google Search into SafeSearch by resolving www.google.com to forcesafesearch.google.com.",
+    "zh-CN": "把 www.google.com 解析到 forcesafesearch.google.com，强制开启安全搜索。"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "54d96c660f4950cd2ea360f950e8792dfa37824f400da14c2e8ad91c9747597e",
+      "size": 204
+    },
+    {
+      "path": "src/script.js",
+      "sha256": "12a94baf30a22015f0d873dd5680e7f7cd777ca2a01e6ce9bfa6c7b0ec1e0ea9",
+      "size": 868
+    }
+  ],
+  "id": "config_script/safesearch-google",
+  "install": {},
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Google SafeSearch",
+    "zh-CN": "Google 安全搜索"
+  },
+  "schema_version": 1,
+  "tags": [
+    "parental",
+    "safesearch"
+  ],
+  "type": "config_script",
+  "version": "3.0.0"
+}
