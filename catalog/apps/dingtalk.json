@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "work",
+    "domains": [
+      "dingtalk.com",
+      "dingtalkapps.com"
+    ],
+    "icon": "",
+    "id": "dingtalk",
+    "name": "钉钉",
+    "names": {
+      "en": "DingTalk",
+      "zh-CN": "钉钉"
+    },
+    "vendor": "阿里巴巴"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "work",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for DingTalk.",
+    "zh-CN": "钉钉的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/dingtalk",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "DingTalk",
+    "zh-CN": "钉钉"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

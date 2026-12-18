@@ -1,0 +1,43 @@
+{
+  "app": {
+    "category": "developer",
+    "domains": [
+      "ghcr.io",
+      "github.com",
+      "githubassets.com",
+      "githubusercontent.com"
+    ],
+    "icon": "",
+    "id": "github",
+    "name": "GitHub",
+    "names": {
+      "en": "GitHub",
+      "zh-CN": "GitHub"
+    },
+    "vendor": "GitHub"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "developer",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for GitHub.",
+    "zh-CN": "GitHub的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/github",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "GitHub",
+    "zh-CN": "GitHub"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

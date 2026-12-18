@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "ydstatic.com",
+      "youdao.com"
+    ],
+    "icon": "",
+    "id": "youdao",
+    "name": "有道",
+    "names": {
+      "en": "Youdao",
+      "zh-CN": "有道"
+    },
+    "vendor": "网易有道"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Youdao.",
+    "zh-CN": "有道的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/youdao",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Youdao",
+    "zh-CN": "有道"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

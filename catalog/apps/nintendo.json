@@ -1,0 +1,43 @@
+{
+  "app": {
+    "category": "gaming",
+    "domains": [
+      "nintendo.co.jp",
+      "nintendo.com",
+      "nintendo.net",
+      "nintendoswitch.com"
+    ],
+    "icon": "",
+    "id": "nintendo",
+    "name": "任天堂",
+    "names": {
+      "en": "Nintendo",
+      "zh-CN": "任天堂"
+    },
+    "vendor": "任天堂"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "gaming",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Nintendo.",
+    "zh-CN": "任天堂的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/nintendo",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Nintendo",
+    "zh-CN": "任天堂"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

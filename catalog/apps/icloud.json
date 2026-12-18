@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "storage",
+    "domains": [
+      "icloud-content.com",
+      "icloud.com",
+      "icloud.com.cn"
+    ],
+    "icon": "",
+    "id": "icloud",
+    "name": "苹果 iCloud",
+    "names": {
+      "en": "Apple iCloud",
+      "zh-CN": "苹果 iCloud"
+    },
+    "vendor": "苹果"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "storage",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Apple iCloud.",
+    "zh-CN": "苹果 iCloud的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/icloud",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Apple iCloud",
+    "zh-CN": "苹果 iCloud"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

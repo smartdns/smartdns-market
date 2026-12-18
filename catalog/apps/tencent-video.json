@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "video",
+    "domains": [
+      "v.qq.com",
+      "video.qq.com",
+      "wetv.vip"
+    ],
+    "icon": "",
+    "id": "tencent-video",
+    "name": "腾讯视频",
+    "names": {
+      "en": "Tencent Video",
+      "zh-CN": "腾讯视频"
+    },
+    "vendor": "腾讯"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "video",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Tencent Video.",
+    "zh-CN": "腾讯视频的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/tencent-video",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Tencent Video",
+    "zh-CN": "腾讯视频"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

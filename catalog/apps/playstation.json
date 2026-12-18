@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "gaming",
+    "domains": [
+      "playstation.com",
+      "playstation.net",
+      "sonyentertainmentnetwork.com"
+    ],
+    "icon": "",
+    "id": "playstation",
+    "name": "PlayStation Network",
+    "names": {
+      "en": "PlayStation Network",
+      "zh-CN": "PlayStation Network"
+    },
+    "vendor": "索尼"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "gaming",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for PlayStation Network.",
+    "zh-CN": "PlayStation Network的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/playstation",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "PlayStation Network",
+    "zh-CN": "PlayStation Network"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

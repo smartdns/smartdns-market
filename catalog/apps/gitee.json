@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "developer",
+    "domains": [
+      "gitee.com"
+    ],
+    "icon": "",
+    "id": "gitee",
+    "name": "码云 Gitee",
+    "names": {
+      "en": "Gitee",
+      "zh-CN": "码云 Gitee"
+    },
+    "vendor": "开源中国"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "developer",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Gitee.",
+    "zh-CN": "码云 Gitee的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/gitee",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Gitee",
+    "zh-CN": "码云 Gitee"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "cnki.com.cn",
+      "cnki.net"
+    ],
+    "icon": "",
+    "id": "cnki",
+    "name": "中国知网",
+    "names": {
+      "en": "CNKI",
+      "zh-CN": "中国知网"
+    },
+    "vendor": "同方知网"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for CNKI.",
+    "zh-CN": "中国知网的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/cnki",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "CNKI",
+    "zh-CN": "中国知网"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

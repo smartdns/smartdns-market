@@ -1,0 +1,43 @@
+{
+  "app": {
+    "category": "music",
+    "domains": [
+      "scdn.co",
+      "spoti.fi",
+      "spotify.com",
+      "spotifycdn.com"
+    ],
+    "icon": "",
+    "id": "spotify",
+    "name": "Spotify",
+    "names": {
+      "en": "Spotify",
+      "zh-CN": "Spotify"
+    },
+    "vendor": "Spotify"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "music",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Spotify.",
+    "zh-CN": "Spotify的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/spotify",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Spotify",
+    "zh-CN": "Spotify"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

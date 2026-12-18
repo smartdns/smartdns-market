@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "social",
+    "domains": [
+      "im.qq.com",
+      "qzone.com",
+      "qzone.qq.com"
+    ],
+    "icon": "",
+    "id": "qq",
+    "name": "QQ",
+    "names": {
+      "en": "QQ",
+      "zh-CN": "QQ"
+    },
+    "vendor": "腾讯"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "social",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for QQ.",
+    "zh-CN": "QQ的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/qq",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "QQ",
+    "zh-CN": "QQ"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

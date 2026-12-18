@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "developer",
+    "domains": [
+      "pypi.org",
+      "pythonhosted.org"
+    ],
+    "icon": "",
+    "id": "pypi",
+    "name": "PyPI",
+    "names": {
+      "en": "PyPI",
+      "zh-CN": "PyPI"
+    },
+    "vendor": "Python Software Foundation"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "developer",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for PyPI.",
+    "zh-CN": "PyPI的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/pypi",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "PyPI",
+    "zh-CN": "PyPI"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "smart_home",
+    "domains": [
+      "ezviz.com",
+      "ezvizlife.com",
+      "ys7.com"
+    ],
+    "icon": "",
+    "id": "ezviz",
+    "name": "萤石",
+    "names": {
+      "en": "EZVIZ",
+      "zh-CN": "萤石"
+    },
+    "vendor": "萤石网络"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "smart_home",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for EZVIZ.",
+    "zh-CN": "萤石的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/ezviz",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "EZVIZ",
+    "zh-CN": "萤石"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "els-cdn.com",
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "icon": "",
+    "id": "elsevier",
+    "name": "ScienceDirect（爱思唯尔）",
+    "names": {
+      "en": "ScienceDirect (Elsevier)",
+      "zh-CN": "ScienceDirect（爱思唯尔）"
+    },
+    "vendor": "爱思唯尔"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for ScienceDirect (Elsevier).",
+    "zh-CN": "ScienceDirect（爱思唯尔）的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/elsevier",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "ScienceDirect (Elsevier)",
+    "zh-CN": "ScienceDirect（爱思唯尔）"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}
