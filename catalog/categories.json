@@ -3,6 +3,14 @@
     "en": "AI services",
     "zh-CN": "人工智能"
   },
+  "developer": {
+    "en": "Developer",
+    "zh-CN": "开发者"
+  },
+  "education": {
+    "en": "Education and academic",
+    "zh-CN": "教育学术"
+  },
   "examples": {
     "en": "Examples",
     "zh-CN": "示例"
@@ -27,6 +35,10 @@
     "en": "Miscellaneous",
     "zh-CN": "其他"
   },
+  "music": {
+    "en": "Music",
+    "zh-CN": "音乐"
+  },
   "search": {
     "en": "Search",
     "zh-CN": "搜索"
@@ -35,9 +47,17 @@
     "en": "Shopping",
     "zh-CN": "购物"
   },
+  "smart_home": {
+    "en": "Smart home",
+    "zh-CN": "智能家居"
+  },
   "social": {
     "en": "Social",
     "zh-CN": "社交"
+  },
+  "storage": {
+    "en": "Cloud storage",
+    "zh-CN": "云存储"
   },
   "travel": {
     "en": "Travel",
@@ -50,5 +70,9 @@
   "video": {
     "en": "Video",
     "zh-CN": "视频"
+  },
+  "work": {
+    "en": "Work and collaboration",
+    "zh-CN": "办公协作"
   }
 }

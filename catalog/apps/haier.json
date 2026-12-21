@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "smart_home",
+    "domains": [
+      "haier.com",
+      "haier.net"
+    ],
+    "icon": "",
+    "id": "haier",
+    "name": "海尔",
+    "names": {
+      "en": "Haier",
+      "zh-CN": "海尔"
+    },
+    "vendor": "海尔"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "smart_home",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Haier.",
+    "zh-CN": "海尔的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/haier",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Haier",
+    "zh-CN": "海尔"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

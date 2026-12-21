@@ -1,0 +1,44 @@
+{
+  "app": {
+    "category": "smart_home",
+    "domains": [
+      "tuya.com",
+      "tuyacn.com",
+      "tuyaeu.com",
+      "tuyain.com",
+      "tuyaus.com"
+    ],
+    "icon": "",
+    "id": "tuya",
+    "name": "涂鸦智能",
+    "names": {
+      "en": "Tuya Smart",
+      "zh-CN": "涂鸦智能"
+    },
+    "vendor": "涂鸦智能"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "smart_home",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Tuya Smart.",
+    "zh-CN": "涂鸦智能的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/tuya",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Tuya Smart",
+    "zh-CN": "涂鸦智能"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

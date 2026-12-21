@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "developer",
+    "domains": [
+      "npmjs.com",
+      "npmjs.org"
+    ],
+    "icon": "",
+    "id": "npm",
+    "name": "npm",
+    "names": {
+      "en": "npm",
+      "zh-CN": "npm"
+    },
+    "vendor": "npm"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "developer",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for npm.",
+    "zh-CN": "npm的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/npm",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "npm",
+    "zh-CN": "npm"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

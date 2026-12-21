@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "storage",
+    "domains": [
+      "alipan.com",
+      "aliyundrive.com"
+    ],
+    "icon": "",
+    "id": "aliyundrive",
+    "name": "阿里云盘",
+    "names": {
+      "en": "Aliyun Drive",
+      "zh-CN": "阿里云盘"
+    },
+    "vendor": "阿里巴巴"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "storage",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Aliyun Drive.",
+    "zh-CN": "阿里云盘的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/aliyundrive",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Aliyun Drive",
+    "zh-CN": "阿里云盘"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "wanfangdata.com.cn"
+    ],
+    "icon": "",
+    "id": "wanfang",
+    "name": "万方数据",
+    "names": {
+      "en": "Wanfang Data",
+      "zh-CN": "万方数据"
+    },
+    "vendor": "万方数据"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Wanfang Data.",
+    "zh-CN": "万方数据的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/wanfang",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Wanfang Data",
+    "zh-CN": "万方数据"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

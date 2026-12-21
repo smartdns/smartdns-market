@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "chaoxing.com"
+    ],
+    "icon": "",
+    "id": "chaoxing",
+    "name": "超星学习通",
+    "names": {
+      "en": "Chaoxing (Xuexitong)",
+      "zh-CN": "超星学习通"
+    },
+    "vendor": "超星"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Chaoxing (Xuexitong).",
+    "zh-CN": "超星学习通的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/chaoxing",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Chaoxing (Xuexitong)",
+    "zh-CN": "超星学习通"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

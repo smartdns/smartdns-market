@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "zhihuishu.com"
+    ],
+    "icon": "",
+    "id": "zhihuishu",
+    "name": "智慧树",
+    "names": {
+      "en": "Zhihuishu",
+      "zh-CN": "智慧树"
+    },
+    "vendor": "智慧树"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Zhihuishu.",
+    "zh-CN": "智慧树的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/zhihuishu",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Zhihuishu",
+    "zh-CN": "智慧树"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

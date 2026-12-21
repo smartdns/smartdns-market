@@ -1,0 +1,43 @@
+{
+  "app": {
+    "category": "gaming",
+    "domains": [
+      "hoyolab.com",
+      "hoyoverse.com",
+      "mihoyo.com",
+      "yuanshen.com"
+    ],
+    "icon": "",
+    "id": "mihoyo",
+    "name": "米哈游 / HoYoverse（原神）",
+    "names": {
+      "en": "miHoYo / HoYoverse (Genshin Impact)",
+      "zh-CN": "米哈游 / HoYoverse（原神）"
+    },
+    "vendor": "米哈游"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "gaming",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for miHoYo / HoYoverse (Genshin Impact).",
+    "zh-CN": "米哈游 / HoYoverse（原神）的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/mihoyo",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "miHoYo / HoYoverse (Genshin Impact)",
+    "zh-CN": "米哈游 / HoYoverse（原神）"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

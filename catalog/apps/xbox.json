@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "gaming",
+    "domains": [
+      "xbox.com",
+      "xboxlive.com",
+      "xboxservices.com"
+    ],
+    "icon": "",
+    "id": "xbox",
+    "name": "Xbox",
+    "names": {
+      "en": "Xbox",
+      "zh-CN": "Xbox"
+    },
+    "vendor": "微软"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "gaming",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Xbox.",
+    "zh-CN": "Xbox的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/xbox",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Xbox",
+    "zh-CN": "Xbox"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

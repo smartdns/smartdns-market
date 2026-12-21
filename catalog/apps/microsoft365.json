@@ -1,0 +1,49 @@
+{
+  "app": {
+    "category": "work",
+    "domains": [
+      "microsoft365.com",
+      "microsoftonline.com",
+      "office.com",
+      "office.net",
+      "office365.com",
+      "onedrive.com",
+      "outlook.com",
+      "sharepoint.com",
+      "skype.com",
+      "teams.microsoft.com"
+    ],
+    "icon": "",
+    "id": "microsoft365",
+    "name": "微软 365（Office、Teams、Outlook、OneDrive）",
+    "names": {
+      "en": "Microsoft 365 (Office, Teams, Outlook, OneDrive)",
+      "zh-CN": "微软 365（Office、Teams、Outlook、OneDrive）"
+    },
+    "vendor": "微软"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "work",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Microsoft 365 (Office, Teams, Outlook, OneDrive).",
+    "zh-CN": "微软 365（Office、Teams、Outlook、OneDrive）的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/microsoft365",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Microsoft 365 (Office, Teams, Outlook, OneDrive)",
+    "zh-CN": "微软 365（Office、Teams、Outlook、OneDrive）"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

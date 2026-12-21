@@ -1,0 +1,42 @@
+{
+  "app": {
+    "category": "gaming",
+    "domains": [
+      "game.qq.com",
+      "gamesafe.qq.com",
+      "wegame.com.cn"
+    ],
+    "icon": "",
+    "id": "tencentgames",
+    "name": "腾讯游戏与WeGame",
+    "names": {
+      "en": "Tencent Games and WeGame",
+      "zh-CN": "腾讯游戏与WeGame"
+    },
+    "vendor": "腾讯"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "gaming",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Tencent Games and WeGame.",
+    "zh-CN": "腾讯游戏与WeGame的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/tencentgames",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Tencent Games and WeGame",
+    "zh-CN": "腾讯游戏与WeGame"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

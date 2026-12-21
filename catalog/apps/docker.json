@@ -1,0 +1,41 @@
+{
+  "app": {
+    "category": "developer",
+    "domains": [
+      "docker.com",
+      "docker.io"
+    ],
+    "icon": "",
+    "id": "docker",
+    "name": "Docker Hub",
+    "names": {
+      "en": "Docker Hub",
+      "zh-CN": "Docker Hub"
+    },
+    "vendor": "Docker"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "developer",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Docker Hub.",
+    "zh-CN": "Docker Hub的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/docker",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Docker Hub",
+    "zh-CN": "Docker Hub"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

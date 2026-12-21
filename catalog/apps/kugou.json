@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "music",
+    "domains": [
+      "kugou.com"
+    ],
+    "icon": "",
+    "id": "kugou",
+    "name": "酷狗音乐",
+    "names": {
+      "en": "Kugou Music",
+      "zh-CN": "酷狗音乐"
+    },
+    "vendor": "腾讯音乐"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "music",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for Kugou Music.",
+    "zh-CN": "酷狗音乐的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/kugou",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "Kugou Music",
+    "zh-CN": "酷狗音乐"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}

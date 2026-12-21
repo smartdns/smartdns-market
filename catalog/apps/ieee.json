@@ -1,0 +1,40 @@
+{
+  "app": {
+    "category": "education",
+    "domains": [
+      "ieee.org"
+    ],
+    "icon": "",
+    "id": "ieee",
+    "name": "IEEE Xplore",
+    "names": {
+      "en": "IEEE Xplore",
+      "zh-CN": "IEEE Xplore"
+    },
+    "vendor": "IEEE"
+  },
+  "authors": [
+    "SmartDNS contributors"
+  ],
+  "capabilities": [],
+  "category": "education",
+  "changelog": "Initial app catalog entry.",
+  "description": {
+    "en": "Domain catalog entry for IEEE Xplore.",
+    "zh-CN": "IEEE Xplore的域名目录条目。"
+  },
+  "files": [],
+  "id": "app_template/ieee",
+  "install": {
+    "format": "app-catalog"
+  },
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.0.0",
+  "name": {
+    "en": "IEEE Xplore",
+    "zh-CN": "IEEE Xplore"
+  },
+  "schema_version": 1,
+  "type": "app_template",
+  "version": "1.0.0"
+}
