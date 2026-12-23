@@ -1,0 +1,41 @@
+{
+  "authors": [
+    "SmartDNS"
+  ],
+  "capabilities": [
+    "forwarding.write",
+    "net.lan"
+  ],
+  "category": "work",
+  "changelog": "First release.",
+  "description": {
+    "de": "Leitet ausgewählte Domains über den eigenen Proxyserver oder eine Netzwerkschnittstelle; alles andere bleibt direkt.",
+    "en": "Sends the domains you choose out through your own proxy server or network interface; everything else stays direct.",
+    "zh-CN": "让选中的域名从自己的代理服务器或网卡出去，其余照常直连。"
+  },
+  "files": [
+    {
+      "path": "script.js",
+      "sha256": "361cc42d215196bdb7e8e87b097d7fb954b58ed2504bcadce8959b32f11877ef",
+      "size": 10608
+    }
+  ],
+  "id": "config_script/domain-egress",
+  "install": {},
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.2026.12-24",
+  "name": {
+    "de": "Domains über eigenen Ausgang",
+    "en": "Domain exit",
+    "zh-CN": "域名走指定出口"
+  },
+  "schema_version": 1,
+  "tags": [
+    "network",
+    "proxy",
+    "office",
+    "education"
+  ],
+  "type": "config_script",
+  "version": "1.0.0"
+}
