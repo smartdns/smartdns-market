@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "search",
-  "changelog": "First release in the market repository.",
+  "changelog": "Localized names and explanations for the settings.",
   "description": {
     "en": "Forces moderate or strict YouTube Restricted Mode with CNAME rewrites for its web, mobile and API hosts.",
     "zh-CN": "通过 CNAME 改写，为 YouTube 网页、移动端与 API 强制开启中等或严格受限模式。"
@@ -14,14 +14,14 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "4a96940724d8e519974ba358b2ca6157b204d2d87f762db6779b35d2e4c79d30",
-      "size": 1323
+      "sha256": "abe31826d9d67c52bbcab361cb10c2a56bb95ef8508f5841313c61e12b0efeda",
+      "size": 1809
     }
   ],
   "id": "config_script/safesearch-youtube",
   "install": {},
   "license": "Apache-2.0",
-  "min_smartdns_version": "1.0.0",
+  "min_smartdns_version": "1.2026.12-24",
   "name": {
     "en": "YouTube Restricted Mode",
     "zh-CN": "YouTube 受限模式"
@@ -32,5 +32,5 @@
     "safesearch"
   ],
   "type": "config_script",
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

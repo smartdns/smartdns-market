@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name        example-css
-// @version     1.1.0
+// @version     1.1.2
 // @author      smartdns
 // @description Validation script for the content market. Injects one visible banner on example.com, a reserved domain that serves no real traffic, so installing it cannot affect any site you actually use. Also demonstrates the settings panel: the fields below render as a form at /panel/example-css.
 // @match       *://example.com/*
@@ -8,6 +8,20 @@
 // @setting     banner_text:string=Injected by SmartDNS Text shown in the banner.
 // @setting     banner_color:select:green,blue,orange,red=green Banner background colour.
 // @setting     enabled:bool=true Turn the banner off without uninstalling the script.
+// @label       banner_text Banner text | Shown at the top of pages on example.com
+// @label:zh-CN banner_text 横幅文字 | 显示在 example.com 页面顶部
+// @label       banner_color Banner colour | Background colour of the banner
+// @label:zh-CN banner_color 横幅颜色 | 横幅的背景颜色
+// @label       banner_color.green Green
+// @label:zh-CN banner_color.green 绿色
+// @label       banner_color.blue Blue
+// @label:zh-CN banner_color.blue 蓝色
+// @label       banner_color.orange Orange
+// @label:zh-CN banner_color.orange 橙色
+// @label       banner_color.red Red
+// @label:zh-CN banner_color.red 红色
+// @label       enabled Show the banner | Turn it off without uninstalling the script
+// @label:zh-CN enabled 显示横幅 | 无需卸载脚本即可关闭
 // @panel-auth  user
 // ==/UserScript==
 
