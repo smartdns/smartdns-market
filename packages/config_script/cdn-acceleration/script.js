@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name        CDN acceleration
 // @name:zh-CN  CDN 加速
-// @description Speed mode measures console and Steam download servers and answers with the fastest. Cloudflare mode answers every Cloudflare site with the addresses of a public preferred-IP name for your carrier.
-// @description:zh-CN 测速模式：对主机与 Steam 下载服务器测速，返回最快的地址。Cloudflare 优选模式：所有 Cloudflare 网站改用运营商对应的公开优选域名的地址。
-// @version     1.0.0
+// @description Speed mode measures console and Steam download servers and answers with the fastest. Cloudflare mode also tests the addresses of a public preferred-IP name for every Cloudflare site and answers with the fastest.
+// @description:zh-CN 测速模式：对主机与 Steam 下载服务器测速，返回最快的地址。Cloudflare 优选模式：访问 Cloudflare 网站时，把原地址和公开优选域名的地址一起测速，返回最快的。
+// @version     1.0.1
 // @icon        rocket
 // @group       acceleration
 // @scope       scoped
@@ -14,6 +14,26 @@
 // @arg         mode:select:speed,cloudflare=speed Speed: measure download servers. Cloudflare: use a preferred-IP name (third-party, check it works on your line)
 // @arg         preferred:select:telecom,unicom,isp,visa,custom=telecom Preferred-IP name for Cloudflare mode: telecom cf.090227.xyz, unicom cf.877774.xyz, isp isp.qzz.io, visa www.visa.com
 // @arg         custom:string= Your own preferred-IP name (used when "custom" is selected)
+// @label       mode Mode | How faster addresses are chosen
+// @label:zh-CN mode 模式 | 地址的选择方式
+// @label       mode.speed Speed test | Measures console and Steam download servers and answers with the fastest
+// @label:zh-CN mode.speed 测速 | 对主机与 Steam 下载服务器测速，返回最快的地址
+// @label       mode.cloudflare Cloudflare preferred IP | Compares each site's own addresses with a third-party preferred-IP name and answers with the fastest
+// @label:zh-CN mode.cloudflare Cloudflare 优选 | 原地址和第三方优选域名的地址一起测速，返回最快的
+// @label       preferred Preferred-IP name | Used in Cloudflare mode; pick the one for your carrier
+// @label:zh-CN preferred 优选域名 | 用于 Cloudflare 优选模式，按运营商选择
+// @label       preferred.telecom China Telecom | cf.090227.xyz
+// @label:zh-CN preferred.telecom 电信 | cf.090227.xyz
+// @label       preferred.unicom China Unicom | cf.877774.xyz
+// @label:zh-CN preferred.unicom 联通 | cf.877774.xyz
+// @label       preferred.isp By carrier | isp.qzz.io
+// @label:zh-CN preferred.isp 按运营商分线 | isp.qzz.io
+// @label       preferred.visa Visa | www.visa.com
+// @label:zh-CN preferred.visa Visa | www.visa.com
+// @label       preferred.custom Custom | Use the name entered below
+// @label:zh-CN preferred.custom 自定义 | 使用下面填写的域名
+// @label       custom Custom name | Your own preferred-IP name, used when "Custom" is selected
+// @label:zh-CN custom 自定义域名 | 自己的优选域名，选择“自定义”时使用
 // @config-write domain-rules ip-rules
 // ==/UserScript==
 
@@ -81,7 +101,7 @@ function preferredName(ctx) {
 function onApply(ctx) {
   if ((ctx.getArg("mode") || "speed") === "cloudflare") {
     const name = preferredName(ctx);
-    for (const range of CLOUDFLARE_RANGES) check(ctx.config.write("ip-rules", range + " -cname " + name));
+    for (const range of CLOUDFLARE_RANGES) check(ctx.config.write("ip-rules", range + " -cname " + name + " -cname-fastest"));
     return;
   }
   for (const domain of DOWNLOAD_DOMAINS) {

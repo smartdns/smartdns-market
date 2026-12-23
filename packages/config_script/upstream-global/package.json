@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "First release in the market repository.",
+  "changelog": "Localized names and explanations for the settings.",
   "description": {
     "en": "Public encrypted upstream DNS for networks outside mainland China.",
     "zh-CN": "适用于中国大陆以外网络的公共加密上游 DNS。"
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "56a16a842d1f1225275c9f763407f27557cb1df4ba9041bd53758328c11c2ce0",
-      "size": 1188
+      "sha256": "346587b4485cbf77ae9b38db37e639cea94824fcdb95d8a63afda171d8f2a5f9",
+      "size": 1640
     }
   ],
   "id": "config_script/upstream-global",
@@ -37,5 +37,5 @@
     "global"
   ],
   "type": "config_script",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

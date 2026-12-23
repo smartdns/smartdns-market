@@ -8,7 +8,7 @@
     "net.latency"
   ],
   "category": "misc",
-  "changelog": "First release: Switch, PlayStation and Xbox downloads through domestic and regional DNS with speed check; daily scan of a public DNS pool.",
+  "changelog": "Localized names and explanations for the settings.",
   "description": {
     "en": "Faster game and update downloads on Switch, PlayStation and Xbox consoles: domestic and regional DNS, every node measured, the fastest answered.",
     "zh-CN": "加速 Switch、PlayStation、Xbox 游戏机的游戏与更新下载：国内与境外地区 DNS 解析，所有节点测速，返回最快的。"
@@ -16,8 +16,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "bd28e84e7714b91c8a71c524c3fc23e8488b8f55acd0f6d868eb0223a665add9",
-      "size": 5972
+      "sha256": "8b99209d364b87d0148fc9a71c9f8dfff00ea28517ed357feb47db597df059da",
+      "size": 6525
     }
   ],
   "id": "config_script/console-download",
@@ -35,5 +35,5 @@
     "console"
   ],
   "type": "config_script",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

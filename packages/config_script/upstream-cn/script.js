@@ -3,7 +3,7 @@
 // @name:zh-CN  中国大陆运营商上游
 // @description Upstream DNS for mainland China networks: your ISP's DNS plus AliDNS (DoH) and DNSPod (DoT).
 // @description:zh-CN 中国大陆网络的上游 DNS：运营商 DNS + 阿里 DNS（DoH）+ DNSPod（DoT）。
-// @version     1.1.0
+// @version     1.1.1
 // @icon        globe
 // @group       upstream
 // @scope       global
@@ -13,6 +13,18 @@
 // @region      cn
 // @arg         isp:select:auto,telecom,unicom,mobile=auto Carrier: auto uses the DNS servers your ISP handed this router
 // @arg         system_dns:system-dns= The DNS servers this router was handed, comma separated (filled in automatically; used by "auto")
+// @label       isp Carrier | Which carrier DNS servers to use
+// @label:zh-CN isp 运营商 | 使用哪家运营商的 DNS 服务器
+// @label       isp.auto Automatic | The DNS servers your ISP handed this router
+// @label:zh-CN isp.auto 自动 | 使用运营商下发给本路由器的 DNS
+// @label       isp.telecom China Telecom
+// @label:zh-CN isp.telecom 中国电信
+// @label       isp.unicom China Unicom
+// @label:zh-CN isp.unicom 中国联通
+// @label       isp.mobile China Mobile
+// @label:zh-CN isp.mobile 中国移动
+// @label       system_dns Router DNS servers | Filled in automatically and used by "Automatic"; comma separated
+// @label:zh-CN system_dns 本机获得的 DNS | 自动填写，供“自动”使用，逗号分隔
 // @config-write server
 // ==/UserScript==
 

@@ -8,7 +8,7 @@
     "net.latency"
   ],
   "category": "misc",
-  "changelog": "First release: Battle.net, Ubisoft Connect, Epic, EA and NVIDIA driver downloads through domestic and regional DNS with speed check; daily scan of a public DNS pool.",
+  "changelog": "Localized names and explanations for the settings.",
   "description": {
     "en": "Faster Battle.net, Ubisoft Connect, Epic, EA and NVIDIA driver downloads: domestic and regional DNS, every node measured, the fastest answered.",
     "zh-CN": "加速战网、育碧、Epic、EA 客户端下载和 NVIDIA 驱动下载：国内与境外地区 DNS 解析，所有节点测速，返回最快的。"
@@ -16,8 +16,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "6c92884485a7e314a4a61a3e191567c4a73ef2598804403e565997b585663746",
-      "size": 6647
+      "sha256": "a24fa3758e7e802156318e9524cb42d37218e10a1c7f4f5f22eac988b1326324",
+      "size": 7526
     }
   ],
   "id": "config_script/pc-game-download",
@@ -35,5 +35,5 @@
     "pc"
   ],
   "type": "config_script",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

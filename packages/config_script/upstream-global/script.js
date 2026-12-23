@@ -3,7 +3,7 @@
 // @name:zh-CN  海外上游
 // @description Public encrypted upstream DNS for networks outside mainland China.
 // @description:zh-CN 适用于中国大陆以外网络的公共加密上游 DNS。
-// @version     1.1.0
+// @version     1.1.1
 // @icon        globe
 // @group       upstream
 // @scope       global
@@ -12,6 +12,14 @@
 // @grant       write:config
 // @region      !cn
 // @arg         provider:select:cloudflare,google,quad9=cloudflare Public DNS provider
+// @label       provider DNS provider | Public encrypted DNS to use
+// @label:zh-CN provider DNS 服务商 | 使用的公共加密 DNS
+// @label       provider.cloudflare Cloudflare
+// @label:zh-CN provider.cloudflare Cloudflare
+// @label       provider.google Google
+// @label:zh-CN provider.google Google
+// @label       provider.quad9 Quad9 | Also blocks known malicious domains
+// @label:zh-CN provider.quad9 Quad9 | 同时拦截已知恶意域名
 // @config-write server
 // ==/UserScript==
 
