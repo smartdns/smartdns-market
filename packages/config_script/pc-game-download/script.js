@@ -3,7 +3,7 @@
 // @name:zh-CN  PC 游戏与显卡驱动下载加速
 // @description Speeds up downloads from the Battle.net, Ubisoft Connect, Epic and EA app launchers and NVIDIA driver downloads only (not Steam, not in-game traffic). Resolves their download servers through domestic and regional DNS servers, measures every node returned and answers with the fastest. A daily check drops the regional DNS server when it stops answering.
 // @description:zh-CN 仅加速战网、育碧 Ubisoft Connect、Epic、EA app 客户端的下载和 NVIDIA 显卡驱动下载（不含 Steam，也不影响游戏对战流量）。通过国内和境外地区 DNS 解析这些下载服务器，对返回的所有节点测速并返回最快的。每天扫描一次公共 DNS 池，选出返回最近节点的上游。
-// @version     1.0.0
+// @version     1.0.1
 // @icon        rocket
 // @group       acceleration
 // @scope       global
@@ -19,6 +19,18 @@
 // @arg         ea:bool=true EA app (Origin) downloads
 // @arg         nvidia:bool=true NVIDIA driver downloads
 // @arg         regional:string= Your own DNS server to add to the scanned pool (IP address, optional)
+// @label       blizzard Battle.net | Speed up Battle.net downloads
+// @label:zh-CN blizzard 战网 | 加速战网下载
+// @label       ubisoft Ubisoft Connect | Speed up Ubisoft Connect downloads
+// @label:zh-CN ubisoft 育碧 Ubisoft Connect | 加速育碧 Ubisoft Connect 下载
+// @label       epic Epic Games | Speed up Epic Games downloads
+// @label:zh-CN epic Epic Games | 加速 Epic Games 下载
+// @label       ea EA app (Origin) | Speed up EA app (Origin) downloads
+// @label:zh-CN ea EA app（Origin） | 加速 EA app（Origin）下载
+// @label       nvidia NVIDIA drivers | Speed up NVIDIA driver downloads
+// @label:zh-CN nvidia NVIDIA 驱动 | 加速 NVIDIA 显卡驱动下载
+// @label       regional Extra DNS server | Added to the scanned pool; IP address, optional
+// @label:zh-CN regional 额外的 DNS 服务器 | 加入扫描池的 IP 地址，可不填
 // @config-write server domain-rules
 // ==/UserScript==
 

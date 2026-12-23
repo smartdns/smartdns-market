@@ -3,7 +3,7 @@
 // @name:zh-CN  游戏主机下载加速
 // @description Speeds up game and update downloads on Nintendo Switch, PlayStation and Xbox consoles only (not PC or mobile games). Resolves their download servers through domestic and regional DNS servers, measures every node returned and answers with the fastest. A daily scan picks, from a pool of public DNS servers, the ones that return the nearest nodes.
 // @description:zh-CN 仅加速 Nintendo Switch、PlayStation、Xbox 游戏机的游戏与更新下载（不含 PC 和手机游戏）。通过国内和境外地区 DNS 解析这些下载服务器，对返回的所有节点测速并返回最快的。每天扫描一次公共 DNS 池，选出返回最近节点的上游。
-// @version     1.0.0
+// @version     1.0.1
 // @icon        rocket
 // @group       acceleration
 // @scope       global
@@ -17,6 +17,14 @@
 // @arg         playstation:bool=true PlayStation downloads
 // @arg         xbox:bool=true Xbox downloads
 // @arg         regional:string= Your own DNS server to add to the scanned pool (IP address, optional)
+// @label       switch Nintendo Switch | Speed up Switch downloads
+// @label:zh-CN switch Nintendo Switch | 加速 Switch 下载
+// @label       playstation PlayStation | Speed up PlayStation downloads
+// @label:zh-CN playstation PlayStation | 加速 PlayStation 下载
+// @label       xbox Xbox | Speed up Xbox downloads
+// @label:zh-CN xbox Xbox | 加速 Xbox 下载
+// @label       regional Extra DNS server | Added to the scanned pool; IP address, optional
+// @label:zh-CN regional 额外的 DNS 服务器 | 加入扫描池的 IP 地址，可不填
 // @config-write server domain-rules
 // ==/UserScript==
 

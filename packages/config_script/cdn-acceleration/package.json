@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "First release: speed mode for console and Steam downloads, Cloudflare preferred-IP mode.",
+  "changelog": "Localized names and explanations for the settings.",
   "description": {
     "en": "Measures console and Steam download servers and answers with the fastest, or answers Cloudflare sites with a carrier's preferred-IP name.",
     "zh-CN": "对主机与 Steam 下载服务器测速返回最快地址，或让 Cloudflare 网站使用运营商对应的优选域名地址。"
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "1d7273d11afdc92e35cce7ed639ddf35156524b0ffb80cff4254110a563b510d",
-      "size": 3114
+      "sha256": "54065b68115651eb4172de64b8dfd27adca35a58e080d1689c2819b4049975d9",
+      "size": 4716
     }
   ],
   "id": "config_script/cdn-acceleration",
@@ -33,5 +33,5 @@
     "cdn"
   ],
   "type": "config_script",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
