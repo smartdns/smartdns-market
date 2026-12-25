@@ -3,7 +3,7 @@
 // @name:zh-CN  CDN 加速
 // @description Speed mode measures console and Steam download servers and answers with the fastest. Cloudflare mode also tests the addresses of a public preferred-IP name for every Cloudflare site and answers with the fastest.
 // @description:zh-CN 测速模式：对主机与 Steam 下载服务器测速，返回最快的地址。Cloudflare 优选模式：访问 Cloudflare 网站时，把原地址和公开优选域名的地址一起测速，返回最快的。
-// @version     1.0.1
+// @version     1.0.2
 // @icon        rocket
 // @group       acceleration
 // @scope       scoped
@@ -54,25 +54,28 @@ const DOWNLOAD_DOMAINS = [
   "steampipe.akamaized.net",
 ];
 
-// https://www.cloudflare.com/ips-v4 and https://www.cloudflare.com/ips-v6
+// The Cloudflare ranges that serve web sites (from https://www.cloudflare.com/ips).
+// Left out on purpose, a site's preferred address does not answer for them:
+// Tunnel (198.41.128.0/17, 2606:4700:a0::/44), WARP, NTP and mail
+// (162.159.192.0/18, 2606:4700:d0::, 2606:4700:f0::/44), and name servers
+// (173.245.48.0/20, 108.162.192.0/18).
 const CLOUDFLARE_RANGES = [
-  "173.245.48.0/20",
   "103.21.244.0/22",
   "103.22.200.0/22",
   "103.31.4.0/22",
   "141.101.64.0/18",
-  "108.162.192.0/18",
   "190.93.240.0/20",
   "188.114.96.0/20",
   "197.234.240.0/22",
-  "198.41.128.0/17",
-  "162.158.0.0/15",
+  "162.159.128.0/18",
   "104.16.0.0/13",
   "104.24.0.0/14",
   "172.64.0.0/13",
   "131.0.72.0/22",
   "2400:cb00::/32",
-  "2606:4700::/32",
+  "2606:4700::/42",
+  "2606:4700:3000::/36",
+  "2606:4700:4400::/40",
   "2803:f800::/32",
   "2405:b500::/32",
   "2405:8100::/32",

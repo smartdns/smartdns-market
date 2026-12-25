@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "Localized settings; Cloudflare mode now picks the fastest of the original and preferred addresses.",
+  "changelog": "Cloudflare mode no longer replaces the addresses of Cloudflare Tunnel, WARP, NTP and mail; localized settings; it picks the fastest of the original and preferred addresses.",
   "description": {
     "en": "Measures console and Steam download servers and answers with the fastest, or picks the fastest of a Cloudflare site's own and preferred addresses.",
     "zh-CN": "对主机与 Steam 下载服务器测速返回最快地址，或在 Cloudflare 网站的原地址和优选地址中返回最快的。"
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "953664c9ce45effa5512b01119dd638117132bd154871d7a9bbdf1219707d03e",
-      "size": 4770
+      "sha256": "32cd4a1463472687e61737c53105bb7b745ad5b29e7743c1ee2c80cd784aafc9",
+      "size": 5027
     }
   ],
   "id": "config_script/cdn-acceleration",
@@ -33,5 +33,5 @@
     "cdn"
   ],
   "type": "config_script",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
