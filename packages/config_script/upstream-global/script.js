@@ -3,7 +3,7 @@
 // @name:zh-CN  海外上游
 // @description Public encrypted upstream DNS for networks outside mainland China.
 // @description:zh-CN 适用于中国大陆以外网络的公共加密上游 DNS。
-// @version     1.1.1
+// @version     1.1.2
 // @icon        globe
 // @group       upstream
 // @scope       global
@@ -43,5 +43,5 @@ function check(result) {
 }
 
 function onApply(ctx) {
-  for (const line of lines(ctx)) check(ctx.config.write("server", line));
+  for (const line of lines(ctx)) check(ctx.config.write("server", line + " -group default"));
 }

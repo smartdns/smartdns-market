@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "Localized names and explanations for the settings.",
+  "changelog": "Fixed: turning the script on failed with \"invalid config line option\".",
   "description": {
     "en": "Public encrypted upstream DNS for networks outside mainland China.",
     "zh-CN": "适用于中国大陆以外网络的公共加密上游 DNS。"
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "346587b4485cbf77ae9b38db37e639cea94824fcdb95d8a63afda171d8f2a5f9",
-      "size": 1640
+      "sha256": "1cd92e519ce5b6bfe7803a4a189deb56de6ddc44f4e7b41368daab8a40f10c6a",
+      "size": 1660
     }
   ],
   "id": "config_script/upstream-global",
@@ -37,5 +37,5 @@
     "global"
   ],
   "type": "config_script",
-  "version": "1.1.1"
+  "version": "1.1.2"
 }

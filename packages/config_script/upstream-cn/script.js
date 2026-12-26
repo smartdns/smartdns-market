@@ -3,7 +3,7 @@
 // @name:zh-CN  中国大陆运营商上游
 // @description Upstream DNS for mainland China networks: your ISP's DNS plus AliDNS (DoH) and DNSPod (DoT).
 // @description:zh-CN 中国大陆网络的上游 DNS：运营商 DNS + 阿里 DNS（DoH）+ DNSPod（DoT）。
-// @version     1.1.2
+// @version     1.1.3
 // @icon        globe
 // @group       upstream
 // @scope       global
@@ -70,5 +70,5 @@ function check(result) {
 }
 
 function onApply(ctx) {
-  for (const line of lines(ctx)) check(ctx.config.write("server", line));
+  for (const line of lines(ctx)) check(ctx.config.write("server", line + " -group default"));
 }

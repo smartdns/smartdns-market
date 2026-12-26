@@ -6,16 +6,16 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "First release in the market repository.",
+  "changelog": "Fixed: turning the script on failed. EasyList China is no longer included; install its own package if you want it.",
   "description": {
-    "en": "Subscribes to anti-AD and EasyList China and blocks their domain sets.",
-    "zh-CN": "订阅 anti-AD 与 EasyList China，以集合规则拦截广告域名。"
+    "en": "Subscribes to anti-AD and blocks its domains.",
+    "zh-CN": "订阅 anti-AD，以集合规则拦截广告域名。"
   },
   "files": [
     {
       "path": "script.js",
-      "sha256": "f3ef06795dc72b1711a3a612a7fd8fbaa98623c843917fdaa89eaac993795713",
-      "size": 1198
+      "sha256": "4019713f8d0d14cd37656eb882d7bca88407095ef88fbc36fb970f989ff78850",
+      "size": 1070
     }
   ],
   "id": "config_script/adblock-recommended",
@@ -32,5 +32,5 @@
     "ads"
   ],
   "type": "config_script",
-  "version": "2.0.1"
+  "version": "2.0.2"
 }
