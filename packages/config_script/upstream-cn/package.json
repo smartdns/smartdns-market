@@ -6,7 +6,7 @@
     "write:config"
   ],
   "category": "misc",
-  "changelog": "Localized names and explanations for the settings.",
+  "changelog": "States which DNS the China Telecom choice uses.",
   "description": {
     "en": "Upstream DNS for mainland China networks: your ISP's DNS plus AliDNS (DoH) and DNSPod (DoT).",
     "zh-CN": "中国大陆网络的上游 DNS：运营商 DNS + 阿里 DNS（DoH）+ DNSPod（DoT）。"
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "5e6751ef91b49aae457c10384c171236d21444a244b7c3d987ab81e58cd0730a",
-      "size": 2933
+      "sha256": "3e0d9c65e717748ccbf44b400beafbdcf168ae2747bdbe1b0ead82878fbde386",
+      "size": 3222
     }
   ],
   "id": "config_script/upstream-cn",
@@ -37,5 +37,5 @@
     "cn"
   ],
   "type": "config_script",
-  "version": "1.1.1"
+  "version": "1.1.2"
 }

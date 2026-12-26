@@ -3,7 +3,7 @@
 // @name:zh-CN  游戏主机下载加速
 // @description Speeds up game and update downloads on Nintendo Switch, PlayStation and Xbox consoles only (not PC or mobile games). Resolves their download servers through domestic and regional DNS servers, measures every node returned and answers with the fastest. A daily scan picks, from a pool of public DNS servers, the ones that return the nearest nodes.
 // @description:zh-CN 仅加速 Nintendo Switch、PlayStation、Xbox 游戏机的游戏与更新下载（不含 PC 和手机游戏）。通过国内和境外地区 DNS 解析这些下载服务器，对返回的所有节点测速并返回最快的。每天扫描一次公共 DNS 池，选出返回最近节点的上游。
-// @version     1.0.1
+// @version     1.0.2
 // @icon        rocket
 // @group       acceleration
 // @scope       global
@@ -31,7 +31,7 @@
 const GROUP = "script-console-cdn";
 // Domestic DNS: always in the group, so downloads work even if every other server fails.
 const DOMESTIC = ["119.29.29.29", "223.5.5.5"];
-// Public DNS servers that answer from mainland China; the daily scan picks the useful ones.
+// Public DNS servers reachable from mainland China; the daily scan picks the useful ones.
 const POOL = [
   "114.114.114.114", "180.76.76.76",
   "8.210.22.68", "119.28.28.28", "210.0.255.250",
@@ -43,7 +43,12 @@ const MAX_PICKED = 4;
 const PLATFORMS = {
   switch: { domains: ["d4c.nintendo.net"], probe: "atum.hac.lp1.d4c.nintendo.net" },
   playstation: { domains: ["dl.playstation.net"], probe: "gst.prod.dl.playstation.net" },
-  xbox: { domains: ["xboxlive.com", "delivery.mp.microsoft.com"], probe: "xvcf1.xboxlive.com" },
+  // Download hosts only: sign-in and other services of xboxlive.com keep the normal DNS.
+  xbox: {
+    domains: ["assets1.xboxlive.com", "assets2.xboxlive.com", "dlassets.xboxlive.com", "xvcf1.xboxlive.com",
+      "xvcf2.xboxlive.com", "d1.xboxlive.com", "d2.xboxlive.com", "delivery.mp.microsoft.com"],
+    probe: "xvcf1.xboxlive.com",
+  },
 };
 // A plain IPv4 or IPv6 address: the value ends up in a config line.
 const IP_PATTERN = /^(\d{1,3}(\.\d{1,3}){3}|[0-9a-fA-F:]*:[0-9a-fA-F:.]*)$/;
@@ -63,18 +68,20 @@ function regionalServer(ctx) {
 }
 
 // Latency in ms to the first node a server returns for the probe domain, or null.
-// Servers often return the same node, so each node is measured once per scan.
+// Nodes of one /24 network are at the same place, so each network is measured once
+// per scan; that also keeps a scan below the call limit of a run.
 async function nodeLatency(ctx, server, probe, measuredNodes) {
   try {
     const result = await ctx.dns.resolve(probe, "A", { server: server });
     const ip = result.rcode === 0 ? result.answers.find(function (a) { return IP_PATTERN.test(a); }) : null;
     if (!ip) return null;
-    if (!(ip in measuredNodes)) {
-      measuredNodes[ip] = ctx.net.latency(ip + ":443").then(
+    const network = ip.split(".").slice(0, 3).join(".");
+    if (!(network in measuredNodes)) {
+      measuredNodes[network] = ctx.net.latency(ip + ":443").then(
         function (r) { return r.ms == null ? null : r.ms; },
         function () { return null; });
     }
-    return await measuredNodes[ip];
+    return await measuredNodes[network];
   } catch (e) {
     return null;
   }
@@ -82,6 +89,7 @@ async function nodeLatency(ctx, server, probe, measuredNodes) {
 
 // All servers and platforms are measured at once, so a scan takes a few seconds.
 // Per platform, the servers whose node is close to the best one measured are kept.
+// Returns null when nothing could be measured (offline, or the daily call limit is used up).
 async function pickServers(ctx, platforms, candidates) {
   const measuredNodes = {};
   const jobs = [];
@@ -93,6 +101,7 @@ async function pickServers(ctx, platforms, candidates) {
     }
   }
   const results = (await Promise.all(jobs)).filter(function (r) { return r.ms != null; });
+  if (results.length === 0) return null;
   const score = {};
   for (const name of platforms) {
     const measured = results.filter(function (r) { return r.platform === name; });
@@ -114,7 +123,14 @@ async function onApply(ctx) {
   if (platforms.length === 0) return;
   const own = regionalServer(ctx);
   const candidates = DOMESTIC.concat(POOL, own && POOL.indexOf(own) < 0 && DOMESTIC.indexOf(own) < 0 ? [own] : []);
-  const picked = await pickServers(ctx, platforms, candidates);
+  let picked = await pickServers(ctx, platforms, candidates);
+  if (picked) {
+    ctx.kvSet("picked", JSON.stringify(picked));
+  } else {
+    // Keep the servers of the last scan until one works again.
+    picked = JSON.parse(ctx.kvGet("picked") || "[]").filter(function (server) { return candidates.indexOf(server) >= 0; });
+    console.log("nothing could be measured, keeping the last choice");
+  }
   for (const server of DOMESTIC.concat(picked)) {
     check(ctx.config.write("server", server + " -group " + GROUP + " -exclude-default-group"));
   }

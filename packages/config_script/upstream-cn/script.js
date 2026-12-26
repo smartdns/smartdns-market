@@ -3,7 +3,7 @@
 // @name:zh-CN  中国大陆运营商上游
 // @description Upstream DNS for mainland China networks: your ISP's DNS plus AliDNS (DoH) and DNSPod (DoT).
 // @description:zh-CN 中国大陆网络的上游 DNS：运营商 DNS + 阿里 DNS（DoH）+ DNSPod（DoT）。
-// @version     1.1.1
+// @version     1.1.2
 // @icon        globe
 // @group       upstream
 // @scope       global
@@ -17,8 +17,8 @@
 // @label:zh-CN isp 运营商 | 使用哪家运营商的 DNS 服务器
 // @label       isp.auto Automatic | The DNS servers your ISP handed this router
 // @label:zh-CN isp.auto 自动 | 使用运营商下发给本路由器的 DNS
-// @label       isp.telecom China Telecom
-// @label:zh-CN isp.telecom 中国电信
+// @label       isp.telecom China Telecom | Uses the public DNS 114.114.114.114; China Telecom's own servers differ by province, choose "Automatic" for those
+// @label:zh-CN isp.telecom 中国电信 | 使用公共 DNS 114.114.114.114；电信自己的 DNS 各省不同，要用请选“自动”
 // @label       isp.unicom China Unicom
 // @label:zh-CN isp.unicom 中国联通
 // @label       isp.mobile China Mobile
@@ -30,6 +30,7 @@
 
 const PUBLIC_SERVERS = ["https://223.5.5.5/dns-query", "tls://1.12.12.12"];
 const CARRIER_DNS = {
+  // Public DNS: China Telecom has no address that works in every province.
   telecom: ["114.114.114.114"],
   unicom: ["123.125.81.6"],
   mobile: ["211.136.192.6"],

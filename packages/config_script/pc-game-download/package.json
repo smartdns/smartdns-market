@@ -8,7 +8,7 @@
     "net.latency"
   ],
   "category": "misc",
-  "changelog": "Localized names and explanations for the settings.",
+  "changelog": "The scan stays below the call limit, so every platform is measured. A failed scan keeps the last chosen servers.",
   "description": {
     "en": "Faster Battle.net, Ubisoft Connect, Epic, EA and NVIDIA driver downloads: domestic and regional DNS, every node measured, the fastest answered.",
     "zh-CN": "加速战网、育碧、Epic、EA 客户端下载和 NVIDIA 驱动下载：国内与境外地区 DNS 解析，所有节点测速，返回最快的。"
@@ -16,8 +16,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "a24fa3758e7e802156318e9524cb42d37218e10a1c7f4f5f22eac988b1326324",
-      "size": 7526
+      "sha256": "06b9c43cd9807a4a301c51ffd81273105dbcdcf40fa0060694f27e56c50f25de",
+      "size": 8166
     }
   ],
   "id": "config_script/pc-game-download",
@@ -35,5 +35,5 @@
     "pc"
   ],
   "type": "config_script",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }

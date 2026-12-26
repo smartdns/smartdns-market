@@ -4,7 +4,7 @@
   ],
   "capabilities": [],
   "category": "examples",
-  "changelog": "Localized names and explanations for the settings.",
+  "changelog": "Corrected where the settings form opens.",
   "description": {
     "en": "A worked example that injects one configurable banner on the reserved example.com domain.",
     "zh-CN": "一个示例脚本，可在保留域名 example.com 上插入可配置横幅。"
@@ -12,8 +12,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "4975ebaaf4f9e9e8c271020f3c70973e938d01bef92878e95400965cf644ae65",
-      "size": 202
+      "sha256": "6c332363c06d745f13a50388faf76d42b355879ceb654d61b6684c5e18b573ba",
+      "size": 254
     },
     {
       "path": "README.md",
@@ -22,8 +22,8 @@
     },
     {
       "path": "src/script.js",
-      "sha256": "986c86e4103a6874348454cf0452f9f36ac7ac19d9385e2340cdb2e98b0bef2a",
-      "size": 3068
+      "sha256": "5a68b2df0eefb06ae4d9614935deaeab84cdf1f2b574696ca35a85508eea5f3b",
+      "size": 3080
     }
   ],
   "id": "traffic_script/example-css",
@@ -45,5 +45,5 @@
   },
   "schema_version": 1,
   "type": "traffic_script",
-  "version": "1.1.2"
+  "version": "1.1.3"
 }

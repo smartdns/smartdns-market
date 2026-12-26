@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name        example-css
-// @version     1.1.2
+// @version     1.1.3
 // @author      smartdns
-// @description Validation script for the content market. Injects one visible banner on example.com, a reserved domain that serves no real traffic, so installing it cannot affect any site you actually use. Also demonstrates the settings panel: the fields below render as a form at /panel/example-css.
+// @description Validation script for the content market. Injects one visible banner on example.com, a reserved domain that serves no real traffic, so installing it cannot affect any site you actually use. Also demonstrates the settings panel: the fields below render as a form, opened from the script's row on the Traffic Scripts page.
 // @match       *://example.com/*
 // @match       *://www.example.com/*
 // @setting     banner_text:string=Injected by SmartDNS Text shown in the banner.
@@ -27,8 +27,8 @@
 
 // Proves the market pipeline end to end (publish -> review -> install ->
 // the engine actually runs it) and doubles as the smallest worked example
-// of @setting: declaring the fields above is enough to get a settings form
-// at /panel/example-css -- no onPanel needed. Values are read back with
+// of @setting: declaring the fields above is enough to get a settings form,
+// no onPanel needed. Values are read back with
 // ctx.kvGet, which is where the built-in form stores them.
 //
 // Touches nothing but example.com.

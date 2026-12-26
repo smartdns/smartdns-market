@@ -8,7 +8,7 @@
     "net.latency"
   ],
   "category": "misc",
-  "changelog": "Localized names and explanations for the settings.",
+  "changelog": "Xbox: only the download hosts use the separate DNS group. A failed scan keeps the last chosen servers.",
   "description": {
     "en": "Faster game and update downloads on Switch, PlayStation and Xbox consoles: domestic and regional DNS, every node measured, the fastest answered.",
     "zh-CN": "加速 Switch、PlayStation、Xbox 游戏机的游戏与更新下载：国内与境外地区 DNS 解析，所有节点测速，返回最快的。"
@@ -16,8 +16,8 @@
   "files": [
     {
       "path": "script.js",
-      "sha256": "8b99209d364b87d0148fc9a71c9f8dfff00ea28517ed357feb47db597df059da",
-      "size": 6525
+      "sha256": "24764ce8f6a7605c6af2b63c9b894756fd8282a1fff2bb87ad39ee033417f9b3",
+      "size": 7385
     }
   ],
   "id": "config_script/console-download",
@@ -35,5 +35,5 @@
     "console"
   ],
   "type": "config_script",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
