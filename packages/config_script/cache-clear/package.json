@@ -1,0 +1,36 @@
+{
+  "authors": [
+    "SmartDNS"
+  ],
+  "capabilities": [
+    "cache.clear"
+  ],
+  "category": "misc",
+  "changelog": "First release.",
+  "description": {
+    "en": "Clears the DNS cache on demand or once a day: everything, or only chosen domains, a resolver group or the last minutes.",
+    "zh-CN": "手动或每天定时清理 DNS 缓存：可以全部清理，也可以只清理指定域名、解析组或最近几分钟内的缓存。"
+  },
+  "files": [
+    {
+      "path": "script.js",
+      "sha256": "cb802275a9c7fe92790c90c233b4175cfef6df0e6e84a592d148ff0adefdf9fa",
+      "size": 3119
+    }
+  ],
+  "id": "config_script/cache-clear",
+  "install": {},
+  "license": "Apache-2.0",
+  "min_smartdns_version": "1.2026.12-26",
+  "name": {
+    "en": "Clear the DNS cache",
+    "zh-CN": "清理 DNS 缓存"
+  },
+  "schema_version": 1,
+  "tags": [
+    "cache",
+    "ops"
+  ],
+  "type": "config_script",
+  "version": "1.0.0"
+}
